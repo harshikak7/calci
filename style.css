@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(238, 240, 240);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#keys{
+    display: grid;
+    padding: 10px;
+    gap: 10px;
+
+    grid-template-columns:repeat(4,1fr);   
+}
+
+button{
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    border: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    align-items: center;
+}
+button:hover{
+    background-color: rgb(238, 240, 280);
+}
+
+#inputt{
+    display: flex;
+    border: none;
+    height: 60px;
+    box-shadow: none;
+    width: 297px;
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(94, 96, 95);
+}
+.calci{
+    width: auto;
+    background-color: rgb(85, 83, 83);
+    border-radius: 15px;
+}
